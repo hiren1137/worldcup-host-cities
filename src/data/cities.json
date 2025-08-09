@@ -1,0 +1,18 @@
+[
+  {"name":"Atlanta","slug":"atlanta","stadium":"Mercedes-Benz Stadium","capacity":75000},
+  {"name":"Boston","slug":"boston","stadium":"Gillette Stadium","capacity":70000},
+  {"name":"Dallas","slug":"dallas","stadium":"AT&T Stadium","capacity":92967},
+  {"name":"Houston","slug":"houston","stadium":"NRG Stadium","capacity":72220},
+  {"name":"Kansas City","slug":"kansas-city","stadium":"Arrowhead Stadium","capacity":76640},
+  {"name":"Los Angeles","slug":"los-angeles","stadium":"SoFi Stadium","capacity":70240},
+  {"name":"Miami","slug":"miami","stadium":"Hard Rock Stadium","capacity":67518},
+  {"name":"New York/New Jersey","slug":"new-york-new-jersey","stadium":"MetLife Stadium","capacity":87157},
+  {"name":"Philadelphia","slug":"philadelphia","stadium":"Lincoln Financial Field","capacity":69328},
+  {"name":"San Francisco Bay Area","slug":"san-francisco-bay-area","stadium":"Levi's Stadium","capacity":70909},
+  {"name":"Seattle","slug":"seattle","stadium":"Lumen Field","capacity":69000},
+  {"name":"Toronto","slug":"toronto","stadium":"BMO Field","capacity":45736},
+  {"name":"Vancouver","slug":"vancouver","stadium":"BC Place","capacity":54500},
+  {"name":"Guadalajara","slug":"guadalajara","stadium":"Estadio Akron","capacity":48071},
+  {"name":"Mexico City","slug":"mexico-city","stadium":"Estadio Azteca","capacity":87523},
+  {"name":"Monterrey","slug":"monterrey","stadium":"Estadio BBVA","capacity":53460}
+]

@@ -1,0 +1,376 @@
+
+> worldcup-host-cities@0.1.0 dev
+> next dev
+
+ ⚠ Warning: Found multiple lockfiles. Selecting /Users/hirenthakkar/pnpm-lock.yaml.
+   Consider removing the lockfiles at:
+   * /Users/hirenthakkar/Desktop/worldcup host cities - claude code/worldcup-host-cities/package-lock.json
+
+   ▲ Next.js 15.4.6
+   - Local:        http://localhost:3000
+   - Network:      http://172.20.10.14:3000
+   - Experiments (use with caution):
+     · optimizePackageImports
+
+ ✓ Starting...
+ ✓ Ready in 1676ms
+ ○ Compiling / ...
+ ✓ Compiled / in 3.1s (668 modules)
+ GET / 200 in 3443ms
+ GET / 200 in 222ms
+ ○ Compiling /[city]/[category]/[business] ...
+ ✓ Compiled /[city]/[category]/[business] in 664ms (691 modules)
+ GET /images/cities/los-angeles-world-cup-2026-host-city.jpg 404 in 621ms
+ GET /images/cities/atlanta-world-cup-2026-host-city.jpg 404 in 1595ms
+ GET /images/cities/kansas-city-world-cup-2026-host-city.jpg 404 in 1277ms
+ GET /images/cities/dallas-world-cup-2026-host-city.jpg 404 in 1508ms
+ GET /images/cities/houston-world-cup-2026-host-city.jpg 404 in 1278ms
+ GET /images/cities/boston-world-cup-2026-host-city.jpg 404 in 1594ms
+ GET /images/cities/philadelphia-world-cup-2026-host-city.jpg 404 in 114ms
+ GET /images/cities/new-york-new-jersey-world-cup-2026-host-city.jpg 404 in 120ms
+ GET /images/cities/miami-world-cup-2026-host-city.jpg 404 in 121ms
+ GET /images/cities/toronto-world-cup-2026-host-city.jpg 404 in 230ms
+ GET /images/cities/seattle-world-cup-2026-host-city.jpg 404 in 230ms
+ GET /images/cities/san-francisco-bay-area-world-cup-2026-host-city.jpg 404 in 231ms
+ GET /images/cities/guadalajara-world-cup-2026-host-city.jpg 404 in 75ms
+ GET /images/cities/vancouver-world-cup-2026-host-city.jpg 404 in 102ms
+ GET /images/cities/monterrey-world-cup-2026-host-city.jpg 404 in 156ms
+ GET /images/cities/mexico-city-world-cup-2026-host-city.jpg 404 in 157ms
+ ✓ Compiled /[city] in 193ms (685 modules)
+ GET /icon.svg 404 in 689ms
+ GET /manifest.json 404 in 695ms
+ GET /atlanta 200 in 92ms
+ GET /images/stadiums/atlanta-stadium-world-cup-2026.jpg 404 in 175ms
+ GET /manifest.json 404 in 218ms
+ GET /images/businesses/joes-bbq-world-cup-2026-atlanta-fans-authentic-local.jpg 404 in 63ms
+ GET / 200 in 53ms
+ GET /images/cities/houston-world-cup-2026-host-city.jpg 404 in 180ms
+ GET /images/cities/dallas-world-cup-2026-host-city.jpg 404 in 181ms
+ GET /images/cities/boston-world-cup-2026-host-city.jpg 404 in 182ms
+ GET /images/cities/atlanta-world-cup-2026-host-city.jpg 404 in 182ms
+ GET /images/cities/los-angeles-world-cup-2026-host-city.jpg 404 in 278ms
+ GET /images/cities/kansas-city-world-cup-2026-host-city.jpg 404 in 278ms
+ GET /images/cities/new-york-new-jersey-world-cup-2026-host-city.jpg 404 in 199ms
+ GET /images/cities/miami-world-cup-2026-host-city.jpg 404 in 215ms
+ GET /images/cities/philadelphia-world-cup-2026-host-city.jpg 404 in 243ms
+ GET /images/cities/seattle-world-cup-2026-host-city.jpg 404 in 321ms
+ GET /images/cities/san-francisco-bay-area-world-cup-2026-host-city.jpg 404 in 322ms
+ GET /manifest.json 404 in 349ms
+ GET /images/cities/toronto-world-cup-2026-host-city.jpg 404 in 126ms
+ GET /images/cities/monterrey-world-cup-2026-host-city.jpg 404 in 170ms
+ GET /images/cities/mexico-city-world-cup-2026-host-city.jpg 404 in 172ms
+ GET /images/cities/guadalajara-world-cup-2026-host-city.jpg 404 in 172ms
+ GET /images/cities/vancouver-world-cup-2026-host-city.jpg 404 in 173ms
+ ✓ Compiled in 498ms (699 modules)
+ GET / 200 in 68ms
+ GET /manifest.json 404 in 198ms
+ ✓ Compiled in 774ms (699 modules)
+ GET / 200 in 62ms
+ GET /manifest.json 404 in 118ms
+ ✓ Compiled in 407ms (695 modules)
+ GET / 200 in 78ms
+ GET /manifest.json 404 in 69ms
+ GET / 200 in 327ms
+ ○ Compiling /[city]/[category]/[business] ...
+ ✓ Compiled /[city]/[category]/[business] in 530ms (438 modules)
+ GET /images/cities/dallas-world-cup-2026-host-city.jpg 404 in 988ms
+ GET /images/cities/miami-world-cup-2026-host-city.jpg 404 in 899ms
+ GET /images/cities/los-angeles-world-cup-2026-host-city.jpg 404 in 976ms
+ GET /images/cities/kansas-city-world-cup-2026-host-city.jpg 404 in 980ms
+ GET /images/cities/houston-world-cup-2026-host-city.jpg 404 in 991ms
+ GET /images/cities/new-york-new-jersey-world-cup-2026-host-city.jpg 404 in 463ms
+ ✓ Compiled /favicon.ico in 417ms (455 modules)
+ GET /favicon.ico 200 in 625ms
+ GET /images/cities/toronto-world-cup-2026-host-city.jpg 404 in 920ms
+ GET /images/cities/seattle-world-cup-2026-host-city.jpg 404 in 980ms
+ GET /images/cities/san-francisco-bay-area-world-cup-2026-host-city.jpg 404 in 980ms
+ GET /images/cities/philadelphia-world-cup-2026-host-city.jpg 404 in 988ms
+ GET /manifest.json 404 in 999ms
+ GET / 200 in 188ms
+ GET /images/cities/monterrey-world-cup-2026-host-city.jpg 404 in 209ms
+ GET /images/cities/mexico-city-world-cup-2026-host-city.jpg 404 in 212ms
+ GET /images/cities/guadalajara-world-cup-2026-host-city.jpg 404 in 212ms
+ GET /images/cities/vancouver-world-cup-2026-host-city.jpg 404 in 212ms
+ GET / 200 in 489ms
+ GET /favicon.ico 200 in 75ms
+ GET /manifest.json 404 in 98ms
+ GET /atlanta 200 in 106ms
+ GET /manifest.json 404 in 77ms
+ GET /images/businesses/joes-bbq-world-cup-2026-atlanta-fans-authentic-local.jpg 404 in 74ms
+ ○ Compiling /[city]/[category] ...
+ ✓ Compiled /[city]/[category] in 560ms (704 modules)
+ GET /atlanta/restaurants 200 in 1132ms
+ GET /images/businesses/joes-bbq-world-cup-2026-atlanta-fans-authentic-local.jpg 404 in 146ms
+ GET /manifest.json 404 in 203ms
+ GET /atlanta/restaurants/joes-bbq 200 in 61ms
+ GET /images/businesses/joes-bbq-world-cup-2026-atlanta-fans-authentic-local.jpg 404 in 74ms
+ GET /manifest.json 404 in 46ms
+ GET /images/businesses/joes-bbq-world-cup-2026-atlanta-fans-authentic-local.jpg 404 in 107ms
+ GET /manifest.json 404 in 107ms
+ GET / 200 in 57ms
+ GET /manifest.json 404 in 63ms
+ GET / 200 in 266ms
+ GET /favicon.ico 200 in 88ms
+ GET /manifest.json 404 in 110ms
+ GET /guadalajara 200 in 102ms
+ GET /images/stadiums/guadalajara-stadium-world-cup-2026.jpg 404 in 227ms
+ GET /manifest.json 404 in 241ms
+ ✓ Compiled in 826ms (701 modules)
+ GET /guadalajara 200 in 184ms
+ GET /manifest.json 404 in 267ms
+ ✓ Compiled in 353ms (701 modules)
+ GET /guadalajara 200 in 103ms
+ GET /manifest.json 404 in 151ms
+ GET /guadalajara 200 in 234ms
+ GET /images/stadiums/guadalajara-stadium-world-cup-2026.jpg 404 in 112ms
+ ✓ Compiled /favicon.ico in 458ms (457 modules)
+ GET /favicon.ico 200 in 766ms
+ GET /manifest.json 404 in 920ms
+ GET / 200 in 52ms
+ GET /manifest.json 404 in 105ms
+ GET / 200 in 256ms
+ GET /favicon.ico 200 in 8ms
+ GET /manifest.json 404 in 106ms
+ ✓ Compiled in 408ms (718 modules)
+ GET / 200 in 77ms
+ GET /manifest.json 404 in 117ms
+ ✓ Compiled in 459ms (701 modules)
+ GET / 200 in 133ms
+ GET /manifest.json 404 in 251ms
+ ✓ Compiled in 275ms (701 modules)
+ GET / 200 in 65ms
+ GET /manifest.json 404 in 125ms
+ GET / 200 in 243ms
+ ✓ Compiled /favicon.ico in 149ms (457 modules)
+ GET /favicon.ico 200 in 352ms
+ GET /manifest.json 404 in 509ms
+ GET /kansas-city 200 in 54ms
+ GET /images/stadiums/kansas-city-stadium-world-cup-2026.jpg 404 in 141ms
+ GET /manifest.json 404 in 133ms
+ GET /images/businesses/kc-barbecue-masters-world-cup-2026-kansas-city.jpg 404 in 48ms
+ GET /kansas-city/restaurants 200 in 56ms
+ GET /images/businesses/kc-barbecue-masters-world-cup-2026-kansas-city.jpg 404 in 105ms
+ GET /manifest.json 404 in 62ms
+ GET /kansas-city/restaurants 200 in 155ms
+ GET /images/stadiums/kansas-city-stadium-world-cup-2026.jpg 404 in 149ms
+ GET /manifest.json 404 in 166ms
+ GET /images/businesses/kc-barbecue-masters-world-cup-2026-kansas-city.jpg 404 in 81ms
+ ✓ Compiled in 242ms (261 modules)
+ GET /kansas-city 200 in 61ms
+ GET /manifest.json 404 in 49ms
+ GET / 200 in 53ms
+ GET /manifest.json 404 in 96ms
+ ✓ Compiled in 763ms (718 modules)
+ GET / 200 in 72ms
+ GET /manifest.json 404 in 137ms
+ ✓ Compiled in 415ms (718 modules)
+ GET / 200 in 108ms
+ GET /manifest.json 404 in 118ms
+ GET / 200 in 252ms
+ GET /favicon.ico 200 in 40ms
+ GET /manifest.json 404 in 94ms
+ ✓ Compiled in 538ms (718 modules)
+ GET / 200 in 48ms
+ GET /manifest.json 404 in 92ms
+ ✓ Compiled in 385ms (718 modules)
+ GET / 200 in 58ms
+ GET /manifest.json 404 in 185ms
+ GET / 200 in 234ms
+ GET /favicon.ico 200 in 31ms
+ GET /manifest.json 404 in 128ms
+ ✓ Compiled in 580ms (718 modules)
+ GET / 200 in 60ms
+ GET /manifest.json 404 in 81ms
+ ⨯ ./src/components/CityCard.tsx
+Error:   [31mx[0m Expected '</', got 'jsx text (
+  [31m|[0m     )'
+     ,-[[36;1;4m/Users/hirenthakkar/Desktop/worldcup host cities - claude code/worldcup-host-cities/src/components/CityCard.tsx[0m:164:1]
+ [2m161[0m |             </div>
+ [2m162[0m |     
+ [2m163[0m |             <meta itemProp="description" content={`${city.name} - Official FIFA World Cup 2026 host city featuring ${city.stadium}.`} />
+ [2m164[0m | [35;1m,[0m[35;1m-[0m[35;1m>[0m       </article>
+ [2m165[0m | [35;1m`[0m[35;1m-[0m[35;1m>[0m     </Link>
+ [2m166[0m |       );
+ [2m167[0m |     };
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/CityCard.tsx
+./src/app/page.tsx
+ ⨯ ./src/components/CityCard.tsx
+Error:   [31mx[0m Expected '</', got 'jsx text (
+  [31m|[0m     )'
+     ,-[[36;1;4m/Users/hirenthakkar/Desktop/worldcup host cities - claude code/worldcup-host-cities/src/components/CityCard.tsx[0m:164:1]
+ [2m161[0m |             </div>
+ [2m162[0m |     
+ [2m163[0m |             <meta itemProp="description" content={`${city.name} - Official FIFA World Cup 2026 host city featuring ${city.stadium}.`} />
+ [2m164[0m | [35;1m,[0m[35;1m-[0m[35;1m>[0m       </article>
+ [2m165[0m | [35;1m`[0m[35;1m-[0m[35;1m>[0m     </Link>
+ [2m166[0m |       );
+ [2m167[0m |     };
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/CityCard.tsx
+./src/app/page.tsx
+ ○ Compiling /_error ...
+ ⨯ ./src/components/CityCard.tsx
+Error:   [31mx[0m Expected '</', got 'jsx text (
+  [31m|[0m     )'
+     ,-[[36;1;4m/Users/hirenthakkar/Desktop/worldcup host cities - claude code/worldcup-host-cities/src/components/CityCard.tsx[0m:164:1]
+ [2m161[0m |             </div>
+ [2m162[0m |     
+ [2m163[0m |             <meta itemProp="description" content={`${city.name} - Official FIFA World Cup 2026 host city featuring ${city.stadium}.`} />
+ [2m164[0m | [35;1m,[0m[35;1m-[0m[35;1m>[0m       </article>
+ [2m165[0m | [35;1m`[0m[35;1m-[0m[35;1m>[0m     </Link>
+ [2m166[0m |       );
+ [2m167[0m |     };
+     `----
+
+Caused by:
+    Syntax Error
+
+Import trace for requested module:
+./src/components/CityCard.tsx
+./src/app/page.tsx
+ GET / 500 in 3034ms
+ GET / 500 in 647ms
+ GET /favicon.ico 500 in 236ms
+ ✓ Compiled /_error in 793ms (1046 modules)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+ ○ Compiling /_not-found ...
+ GET / 200 in 569ms
+ ✓ Compiled /_not-found in 2.4s (1037 modules)
+ GET /favicon.ico 200 in 967ms
+ GET /manifest.json 404 in 1055ms
+ ✓ Compiled in 2s (1029 modules)
+ GET / 200 in 210ms
+ GET /manifest.json 404 in 410ms
+ GET / 200 in 552ms
+ ✓ Compiled /favicon.ico in 328ms (637 modules)
+ GET /favicon.ico 200 in 1113ms
+ GET /manifest.json 404 in 1110ms
+ GET /atlanta 200 in 102ms
+ GET /manifest.json 404 in 66ms
+ GET / 200 in 45ms
+ GET /manifest.json 404 in 87ms
+ ✓ Compiled in 502ms (1046 modules)
+ GET / 200 in 72ms
+ GET /manifest.json 404 in 136ms
+ GET / 200 in 244ms
+ GET /favicon.ico 200 in 37ms
+ GET /manifest.json 404 in 70ms
+ GET /houston 200 in 106ms
+ GET /images/stadiums/houston-stadium-world-cup-2026.jpg 404 in 137ms
+ GET /manifest.json 404 in 156ms
+ GET /images/businesses/houston-grand-hotel-world-cup-2026-luxury-stay.jpg 404 in 44ms
+ GET /manifest.json 404 in 84ms
+ GET /atlanta 200 in 76ms
+ GET /manifest.json 404 in 43ms
+ GET /manifest.json 404 in 35ms
+ GET /manifest.json 404 in 58ms
+ GET / 200 in 316ms
+ GET /favicon.ico 200 in 22ms
+ GET /manifest.json 404 in 193ms
+ ✓ Compiled in 798ms (1046 modules)
+ GET / 200 in 80ms
+ GET /manifest.json 404 in 161ms
+ ✓ Compiled in 385ms (1046 modules)
+ GET / 200 in 77ms
+ GET /manifest.json 404 in 123ms
+ ✓ Compiled in 400ms (1029 modules)
+ GET / 200 in 155ms
+ GET /manifest.json 404 in 338ms
+ GET / 200 in 245ms
+ ✓ Compiled /favicon.ico in 232ms (637 modules)
+ GET /favicon.ico 200 in 482ms
+ GET /manifest.json 404 in 641ms
+ ✓ Compiled in 480ms (1046 modules)
+ GET / 200 in 60ms
+ GET /manifest.json 404 in 109ms
+ ✓ Compiled in 491ms (1046 modules)
+ GET / 200 in 41ms
+ GET /manifest.json 404 in 103ms
+ ✓ Compiled in 755ms (1029 modules)
+ GET / 200 in 289ms
+ GET /manifest.json 404 in 364ms
+ GET / 200 in 401ms
+ ✓ Compiled /favicon.ico in 371ms (637 modules)
+ GET /favicon.ico 200 in 909ms
+ GET /manifest.json 404 in 899ms
+ ✓ Compiled in 893ms (1029 modules)
+ GET / 200 in 147ms
+ GET /manifest.json 404 in 231ms
+ GET / 200 in 245ms
+ ✓ Compiled /favicon.ico in 227ms (637 modules)
+ GET /favicon.ico 200 in 495ms
+ GET /manifest.json 404 in 605ms
+ ✓ Compiled in 229ms (409 modules)
+ GET / 200 in 34ms
+ GET /manifest.json 404 in 67ms
+ GET / 200 in 279ms
+ GET /favicon.ico 200 in 11ms
+ GET /manifest.json 404 in 122ms
+ ✓ Compiled in 831ms (1046 modules)
+ GET / 200 in 56ms
+ GET /manifest.json 404 in 142ms
+ ✓ Compiled in 486ms (1046 modules)
+ GET / 200 in 96ms
+ GET /manifest.json 404 in 91ms
+ ✓ Compiled in 351ms (1046 modules)
+ GET / 200 in 42ms
+ GET /manifest.json 404 in 126ms
+ ✓ Compiled in 449ms (1046 modules)
+ GET / 200 in 80ms
+ GET /manifest.json 404 in 111ms
+ ✓ Compiled in 401ms (1029 modules)
+ GET / 200 in 147ms
+ GET /manifest.json 404 in 169ms
+ ✓ Compiled in 454ms (1029 modules)
+ GET / 200 in 84ms
+ GET /manifest.json 404 in 151ms
+ ✓ Compiled in 513ms (1029 modules)
+ GET / 200 in 63ms
+ GET /manifest.json 404 in 106ms
+ ✓ Compiled in 358ms (1029 modules)
+ GET / 200 in 65ms
+ GET /manifest.json 404 in 104ms
+ GET /atlanta 200 in 97ms
+ GET /manifest.json 404 in 194ms
+ GET /atlanta/hotels 200 in 76ms
+ GET /manifest.json 404 in 70ms
+ ✓ Compiled in 745ms (1029 modules)
+ GET /atlanta/hotels 200 in 70ms
+ GET /manifest.json 404 in 302ms
+ GET / 200 in 47ms
+ GET /manifest.json 404 in 96ms
+ ✓ Compiled in 892ms (1029 modules)
+ GET / 200 in 47ms
+ GET /manifest.json 404 in 204ms
+ ✓ Compiled in 475ms (1029 modules)
+ GET / 200 in 70ms
+ GET /manifest.json 404 in 373ms
+ GET /manifest.json 404 in 47ms
+ ✓ Compiled in 439ms (1029 modules)
+ GET / 200 in 55ms
+ GET /manifest.json 404 in 126ms
+ ✓ Compiled in 618ms (1029 modules)
+ GET / 200 in 74ms
+ GET /manifest.json 404 in 148ms
+ ✓ Compiled in 410ms (1029 modules)
+ GET / 200 in 81ms
+ GET /manifest.json 404 in 126ms
+ GET / 200 in 374ms
+ ✓ Compiled /favicon.ico in 489ms (637 modules)
+ GET /favicon.ico 200 in 768ms
+ GET /manifest.json 404 in 893ms
+ GET / 200 in 371ms
+ GET /favicon.ico 200 in 103ms
+ GET /manifest.json 404 in 220ms
+[?25h

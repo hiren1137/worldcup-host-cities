@@ -1,0 +1,6 @@
+[
+  {"name": "Restaurants", "slug": "restaurants"},
+  {"name": "Hotels", "slug": "hotels"},
+  {"name": "Activities", "slug": "activities"},
+  {"name": "Transportation", "slug": "transportation"}
+]
